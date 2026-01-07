@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>תרגול</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav></nav>
+    
+    <div class="container">
+        <h1>תרגול - שבעת הבניינים</h1>
+        
+        <div class="warning-box" style="background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%); border: 3px solid #f39c12; padding: 1.5rem; margin: 2rem 0;">
+            <h3 style="color: #d68910; font-size: 1.3rem; margin-bottom: 1rem;">⚠️ תרגול מאתגר!</h3>
+            <p style="font-size: 1.1rem;">התרגילים בדף זה כוללים פעלים <strong>מבלבלים</strong>, פעלים עם <strong>שינויי עיצורים</strong>, ופעלים עם <strong>ניקוד מטעה</strong>. זהו תרגול שמצריך חשיבה ולא זיהוי אוטומטי!</p>
+        </div>
+        
+        <h2>תרגיל 1: זיהוי בניין - פעלים מבלבלים</h2>
+        <div class="exercise">
+            <h3>זהה את הבניין של כל פועל (שימו לב - פעלים לא "שקופים"!):</h3>
+            
+            <p>1. הַפֹּעַל "נִסְתַּר" שייך לבניין:</p>
+            <input type="radio" name="q1" value="paal"> פָּעַל<br>
+            <input type="radio" name="q1" value="nifal" data-correct="true"> נִפְעַל<br>
+            <input type="radio" name="q1" value="piel"> פִּעֵל<br>
+            <div id="feedback-1" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב לכללי סד״ק!</p>
+            
+            <p>2. הַפֹּעַל "הִשְׁתַּנָּה" שייך לבניין:</p>
+            <input type="radio" name="q2" value="hifil"> הִפְעִיל<br>
+            <input type="radio" name="q2" value="hufal"> הֻפְעַל<br>
+            <input type="radio" name="q2" value="hitpael" data-correct="true"> הִתְפַּעֵל<br>
+            <div id="feedback-2" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב להתחלפות ש׳↔ת׳!</p>
+            
+            <p>3. הַפֹּעַל "הִסְתַּפֵּר" שייך לבניין:</p>
+            <input type="radio" name="q3" value="hifil"> הִפְעִיל<br>
+            <input type="radio" name="q3" value="hufal"> הֻפְעַל<br>
+            <input type="radio" name="q3" value="hitpael" data-correct="true"> הִתְפַּעֵל<br>
+            <div id="feedback-3" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב להתחלפות ס׳↔ת׳!</p>
+            
+            <p>4. הַפֹּעַל "הֻכְתַּב" שייך לבניין:</p>
+            <input type="radio" name="q4" value="hifil"> הִפְעִיל<br>
+            <input type="radio" name="q4" value="hufal" data-correct="true"> הֻפְעַל<br>
+            <input type="radio" name="q4" value="hitpael"> הִתְפַּעֵל<br>
+            <div id="feedback-4" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב לקובוץ לפני השורש!</p>
+            
+            <p>5. הַפֹּעַל "לֻמַּד" שייך לבניין:</p>
+            <input type="radio" name="q5" value="piel"> פִּעֵל<br>
+            <input type="radio" name="q5" value="pual" data-correct="true"> פֻּעַל<br>
+            <input type="radio" name="q5" value="hufal"> הֻפְעַל<br>
+            <div id="feedback-5" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב לקובוץ באות הראשונה של השורש!</p>
+            
+            <p>6. הַפֹּעַל "הִצְטַדֵּק" שייך לבניין:</p>
+            <input type="radio" name="q6" value="hifil"> הִפְעִיל<br>
+            <input type="radio" name="q6" value="hufal"> הֻפְעַל<br>
+            <input type="radio" name="q6" value="hitpael" data-correct="true"> הִתְפַּעֵל<br>
+            <div id="feedback-6" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב להתחלפות צ–ט!</p>
+        </div>
+        
+        <h2>תרגיל 2: זיהוי שורש - פעלים עם שינויי עיצורים</h2>
+        <div class="exercise">
+            <h3>מהו השורש של כל פועל? (שימו לב - חלק מהפעלים כוללים התחלפות עיצורים!)</h3>
+            
+            <p>1. הַפֹּעַל "הִשְׁתַּנָּה" - השורש הוא:</p>
+            <input type="text" id="q7" data-answer="ש.נ.ה" placeholder="הכנס שורש (למשל: ש.נ.ה)">
+            <button onclick="checkAnswer('q7', 'ש.נ.ה', document.getElementById('q7').value)">בדוק</button>
+            <div id="feedback-q7" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: ש' התחלפה עם ת' של הבניין!</p>
+            
+            <p>2. הַפֹּעַל "הִסְתַּפֵּר" - השורש הוא:</p>
+            <input type="text" id="q8" data-answer="ס.פ.ר" placeholder="הכנס שורש">
+            <button onclick="checkAnswer('q8', 'ס.פ.ר', document.getElementById('q8').value)">בדוק</button>
+            <div id="feedback-q8" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: ס' התחלפה עם ת' של הבניין!</p>
+            
+            <p>3. הַפֹּעַל "הִצְטַדֵּק" - השורש הוא:</p>
+            <input type="text" id="q9" data-answer="צ.ד.ק" placeholder="הכנס שורש">
+            <button onclick="checkAnswer('q9', 'צ.ד.ק', document.getElementById('q9').value)">בדוק</button>
+            <div id="feedback-q9" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: צ' התחלפה עם ת' של הבניין!</p>
+            
+            <p>4. הַפֹּעַל "הִזְדַּכֵּר" - השורש הוא:</p>
+            <input type="text" id="q10" data-answer="ז.כ.ר" placeholder="הכנס שורש">
+            <button onclick="checkAnswer('q10', 'ז.כ.ר', document.getElementById('q10').value)">בדוק</button>
+            <div id="feedback-q10" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: ז' התחלפה עם ת' של הבניין!</p>
+            
+            <p>5. הַפֹּעַל "נִחְבַּר" - השורש הוא:</p>
+            <input type="text" id="q11" data-answer="ח.ב.ר" placeholder="הכנס שורש">
+            <button onclick="checkAnswer('q11', 'ח.ב.ר', document.getElementById('q11').value)">בדוק</button>
+            <div id="feedback-q11" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב לכללי חד״ק - אין דגש באות ב'!</p>
+        </div>
+        
+        <h2>תרגיל 3: זיהוי זמן וגוף</h2>
+        <div class="exercise">
+            <h3>זהה את הזמן והגוף של כל פועל:</h3>
+            
+            <p>1. הַפֹּעַל "מִתְכַּתֵּב" - זמן: <select id="q12-time">
+                <option value="">בחר זמן</option>
+                <option value="עבר">עבר</option>
+                <option value="הווה" data-correct="true">הווה</option>
+                <option value="עתיד">עתיד</option>
+            </select>
+            גוף: <select id="q12-guf">
+                <option value="">בחר גוף</option>
+                <option value="מדבר">מדבר</option>
+                <option value="נוכח">נוכח</option>
+                <option value="נסתר" data-correct="true">נסתר</option>
+            </select>
+            <button onclick="checkTimeGuf('q12', 'הווה', 'נסתר')">בדוק</button>
+            <div id="feedback-q12" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: מ"ם עם חיריק בתחילה = זמן הווה!</p>
+            
+            <p>2. הַפֹּעַל "יִשָּׁמַע" - זמן: <select id="q13-time">
+                <option value="">בחר זמן</option>
+                <option value="עבר">עבר</option>
+                <option value="הווה">הווה</option>
+                <option value="עתיד" data-correct="true">עתיד</option>
+            </select>
+            גוף: <select id="q13-guf">
+                <option value="">בחר גוף</option>
+                <option value="מדבר">מדבר</option>
+                <option value="נוכח">נוכח</option>
+                <option value="נסתר" data-correct="true">נסתר</option>
+            </select>
+            <button onclick="checkTimeGuf('q13', 'עתיד', 'נסתר')">בדוק</button>
+            <div id="feedback-q13" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: יו"ד בתחילה = זמן עתיד, נסתר!</p>
+            
+            <p>3. הַפֹּעַל "הֻכְתַּבְתִּי" - זמן: <select id="q14-time">
+                <option value="">בחר זמן</option>
+                <option value="עבר" data-correct="true">עבר</option>
+                <option value="הווה">הווה</option>
+                <option value="עתיד">עתיד</option>
+            </select>
+            גוף: <select id="q14-guf">
+                <option value="">בחר גוף</option>
+                <option value="מדבר" data-correct="true">מדבר</option>
+                <option value="נוכח">נוכח</option>
+                <option value="נסתר">נסתר</option>
+            </select>
+            <button onclick="checkTimeGuf('q14', 'עבר', 'מדבר')">בדוק</button>
+            <div id="feedback-q14" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: "תִּי" בסוף = מדבר, עבר!</p>
+            
+            <p>4. הַפֹּעַל "מְלֻמָּד" - זמן: <select id="q15-time">
+                <option value="">בחר זמן</option>
+                <option value="עבר">עבר</option>
+                <option value="הווה" data-correct="true">הווה</option>
+                <option value="עתיד">עתיד</option>
+            </select>
+            גוף: <select id="q15-guf">
+                <option value="">בחר גוף</option>
+                <option value="מדבר">מדבר</option>
+                <option value="נוכח">נוכח</option>
+                <option value="נסתר" data-correct="true">נסתר</option>
+            </select>
+            <button onclick="checkTimeGuf('q15', 'הווה', 'נסתר')">בדוק</button>
+            <div id="feedback-q15" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: מ"ם עם שווא = זמן הווה, קובוץ באות הראשונה = בניין פֻּעַל!</p>
+        </div>
+        
+        <h2>תרגיל 4: זיהוי פעיל/סביל</h2>
+        <div class="exercise">
+            <h3>האם הפועל פעיל או סביל?</h3>
+            
+            <p>1. הַפֹּעַל "הֻשְׁמַע":</p>
+            <input type="radio" name="q16" value="פעיל"> פעיל<br>
+            <input type="radio" name="q16" value="סביל" data-correct="true"> סביל<br>
+            <div id="feedback-16" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: קובוץ לפני השורש = בניין הֻפְעַל = סביל!</p>
+            
+            <p>2. הַפֹּעַל "מְשֻׁבָּר":</p>
+            <input type="radio" name="q17" value="פעיל"> פעיל<br>
+            <input type="radio" name="q17" value="סביל" data-correct="true"> סביל<br>
+            <div id="feedback-17" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: קובוץ באות הראשונה של השורש = בניין פֻּעַל = סביל!</p>
+            
+            <p>3. הַפֹּעַל "הִשְׁתַּנָּה":</p>
+            <input type="radio" name="q18" value="פעיל"> פעיל<br>
+            <input type="radio" name="q18" value="מיוחד" data-correct="true"> מיוחד (פעיל או סביל)<br>
+            <input type="radio" name="q18" value="סביל"> סביל<br>
+            <div id="feedback-18" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: בניין הִתְפַּעֵל הוא מיוחד - יכול להיות פעיל או סביל!</p>
+            
+            <p>4. הַפֹּעַל "נִסְתַּר":</p>
+            <input type="radio" name="q19" value="פעיל"> פעיל<br>
+            <input type="radio" name="q19" value="סביל" data-correct="true"> סביל<br>
+            <div id="feedback-19" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: נון בתחילה = בניין נִפְעַל = סביל!</p>
+            
+            <p>5. הַפֹּעַל "יְלַמֵּד":</p>
+            <input type="radio" name="q20" value="פעיל" data-correct="true"> פעיל<br>
+            <input type="radio" name="q20" value="סביל"> סביל<br>
+            <div id="feedback-20" class="feedback"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: בניין פִּעֵל = פעיל!</p>
+        </div>
+        
+        <h2>תרגיל 5: השלמת טבלה</h2>
+        <div class="exercise">
+            <h3>השלם את הטבלה הבאה:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>פועל</th>
+                        <th>שורש</th>
+                        <th>בניין</th>
+                        <th>זמן</th>
+                        <th>פעיל/סביל</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>כָּתַב</td>
+                        <td><input type="text" id="t1" data-answer="כ.ת.ב" placeholder="שורש"></td>
+                        <td><input type="text" id="t2" data-answer="פָּעַל" placeholder="בניין"></td>
+                        <td><input type="text" id="t3" data-answer="עבר" placeholder="זמן"></td>
+                        <td><input type="text" id="t4" data-answer="פעיל" placeholder="פעיל/סביל"></td>
+                    </tr>
+                    <tr>
+                        <td>נִכְתַּב</td>
+                        <td><input type="text" id="t5" data-answer="כ.ת.ב" placeholder="שורש"></td>
+                        <td><input type="text" id="t6" data-answer="נִפְעַל" placeholder="בניין"></td>
+                        <td><input type="text" id="t7" data-answer="עבר" placeholder="זמן"></td>
+                        <td><input type="text" id="t8" data-answer="סביל" placeholder="פעיל/סביל"></td>
+                    </tr>
+                    <tr>
+                        <td>לִמֵּד</td>
+                        <td><input type="text" id="t9" data-answer="ל.מ.ד" placeholder="שורש"></td>
+                        <td><input type="text" id="t10" data-answer="פִּעֵל" placeholder="בניין"></td>
+                        <td><input type="text" id="t11" data-answer="עבר" placeholder="זמן"></td>
+                        <td><input type="text" id="t12" data-answer="פעיל" placeholder="פעיל/סביל"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button onclick="checkTable()">בדוק את הטבלה</button>
+            <div id="feedback-table" class="feedback"></div>
+        </div>
+        
+        <h2>תרגיל 6: ניתוח מלא - פעלים מאתגרים</h2>
+        <div class="exercise">
+            <h3>נתח את הפעלים הבאים בצורה מלאה (פעלים עם שינויי עיצורים וניקוד מטעה!):</h3>
+            
+            <p>1. הַפֹּעַל "הִשְׁתַּנָּה":</p>
+            <ul>
+                <li>שורש: <input type="text" id="n1" data-answer="ש.נ.ה" placeholder="שורש"></li>
+                <li>בניין: <input type="text" id="n2" data-answer="הִתְפַּעֵל" placeholder="בניין"></li>
+                <li>גוף: <input type="text" id="n3" data-answer="נסתר" placeholder="גוף"></li>
+                <li>זמן: <input type="text" id="n4" data-answer="עבר" placeholder="זמן"></li>
+                <li>פעיל/סביל: <input type="text" id="n5" data-answer="מיוחד" placeholder="פעיל/סביל"></li>
+            </ul>
+            <button onclick="checkAnalysis('n1', 'n2', 'n3', 'n4', 'n5', ['ש.נ.ה', 'הִתְפַּעֵל', 'נסתר', 'עבר', 'מיוחד'])">בדוק</button>
+            <div id="feedback-n" class="feedback" style="margin-top: 1rem;"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: ש' התחלפה עם ת' של הבניין!</p>
+            
+            <p>2. הַפֹּעַל "נִסְתַּר":</p>
+            <ul>
+                <li>שורש: <input type="text" id="n6" data-answer="ס.ת.ר" placeholder="שורש"></li>
+                <li>בניין: <input type="text" id="n7" data-answer="נִפְעַל" placeholder="בניין"></li>
+                <li>גוף: <input type="text" id="n8" data-answer="נסתר" placeholder="גוף"></li>
+                <li>זמן: <input type="text" id="n9" data-answer="עבר" placeholder="זמן"></li>
+                <li>פעיל/סביל: <input type="text" id="n10" data-answer="סביל" placeholder="פעיל/סביל"></li>
+            </ul>
+            <button onclick="checkAnalysis('n6', 'n7', 'n8', 'n9', 'n10', ['ס.ת.ר', 'נִפְעַל', 'נסתר', 'עבר', 'סביל'])">בדוק</button>
+            <div id="feedback-n2" class="feedback" style="margin-top: 1rem;"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: שימו לב לכללי סד״ק - אין דגש באות ת'!</p>
+            
+            <p>3. הַפֹּעַל "הֻכְתַּבְתִּי":</p>
+            <ul>
+                <li>שורש: <input type="text" id="n11" data-answer="כ.ת.ב" placeholder="שורש"></li>
+                <li>בניין: <input type="text" id="n12" data-answer="הֻפְעַל" placeholder="בניין"></li>
+                <li>גוף: <input type="text" id="n13" data-answer="מדבר" placeholder="גוף"></li>
+                <li>זמן: <input type="text" id="n14" data-answer="עבר" placeholder="זמן"></li>
+                <li>פעיל/סביל: <input type="text" id="n15" data-answer="סביל" placeholder="פעיל/סביל"></li>
+            </ul>
+            <button onclick="checkAnalysis('n11', 'n12', 'n13', 'n14', 'n15', ['כ.ת.ב', 'הֻפְעַל', 'מדבר', 'עבר', 'סביל'])">בדוק</button>
+            <div id="feedback-n3" class="feedback" style="margin-top: 1rem;"></div>
+            <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">💡 רמז: קובוץ לפני השורש = בניין הֻפְעַל, "תִּי" = מדבר עבר!</p>
+        </div>
+        
+        <button onclick="checkAllAnswers()" style="font-size: 1.2rem; padding: 1rem 2rem; margin: 2rem 0;">בדוק את כל התשובות</button>
+        <div id="summary"></div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        // פונקציות נוספות לתרגול
+        function checkTimeGuf(qId, correctTime, correctGuf) {
+            const timeSelect = document.getElementById(qId + '-time');
+            const gufSelect = document.getElementById(qId + '-guf');
+            const feedback = document.getElementById('feedback-' + qId);
+            
+            const selectedTime = timeSelect.value;
+            const selectedGuf = gufSelect.value;
+            
+            if (selectedTime === correctTime && selectedGuf === correctGuf) {
+                feedback.className = 'feedback correct';
+                feedback.textContent = '✓ תשובה נכונה! כל הכבוד!';
+            } else {
+                feedback.className = 'feedback incorrect';
+                feedback.textContent = `✗ תשובה שגויה. התשובה הנכונה היא: זמן - ${correctTime}, גוף - ${correctGuf}`;
+            }
+        }
+        
+        function checkTable() {
+            const answers = [
+                {id: 't1', correct: 'כ.ת.ב'},
+                {id: 't2', correct: 'פָּעַל'},
+                {id: 't3', correct: 'עבר'},
+                {id: 't4', correct: 'פעיל'},
+                {id: 't5', correct: 'כ.ת.ב'},
+                {id: 't6', correct: 'נִפְעַל'},
+                {id: 't7', correct: 'עבר'},
+                {id: 't8', correct: 'סביל'},
+                {id: 't9', correct: 'ל.מ.ד'},
+                {id: 't10', correct: 'פִּעֵל'},
+                {id: 't11', correct: 'עבר'},
+                {id: 't12', correct: 'פעיל'}
+            ];
+            
+            let correct = 0;
+            let total = answers.length;
+            
+            answers.forEach(item => {
+                const input = document.getElementById(item.id);
+                if (input.value.toLowerCase().trim() === item.correct.toLowerCase().trim()) {
+                    input.style.backgroundColor = '#d4edda';
+                    correct++;
+                } else {
+                    input.style.backgroundColor = '#f8d7da';
+                }
+            });
+            
+            const feedback = document.getElementById('feedback-table');
+            if (correct === total) {
+                feedback.className = 'feedback correct';
+                feedback.textContent = `✓ מעולה! כל התשובות נכונות! (${correct}/${total})`;
+            } else {
+                feedback.className = 'feedback incorrect';
+                feedback.textContent = `ענית נכון על ${correct} מתוך ${total} שאלות. נסה שוב!`;
+            }
+        }
+        
+        function checkAnalysis(...args) {
+            // אם הארגומנט האחרון הוא מערך, זה הפורמט הנכון
+            if (Array.isArray(args[args.length - 1])) {
+                const correctAnswers = args[args.length - 1];
+                const inputs = args.slice(0, -1);
+                
+                let correct = 0;
+                inputs.forEach((id, index) => {
+                    const input = document.getElementById(id);
+                    if (input && input.value.toLowerCase().trim() === correctAnswers[index].toLowerCase().trim()) {
+                        input.style.backgroundColor = '#d4edda';
+                        correct++;
+                    } else if (input) {
+                        input.style.backgroundColor = '#f8d7da';
+                    }
+                });
+                
+                // מצא את ה-feedback המתאים לפי ה-input הראשון
+                let feedback = null;
+                const firstInputId = inputs[0];
+                
+                if (firstInputId === 'n1' || firstInputId.startsWith('n1')) {
+                    feedback = document.getElementById('feedback-n');
+                } else if (firstInputId === 'n6' || firstInputId.startsWith('n6')) {
+                    feedback = document.getElementById('feedback-n2');
+                } else if (firstInputId === 'n11' || firstInputId.startsWith('n11')) {
+                    feedback = document.getElementById('feedback-n3');
+                } else {
+                    // נסה למצוא לפי הקונטקסט
+                    const firstInput = document.getElementById(firstInputId);
+                    if (firstInput) {
+                        let current = firstInput.parentElement;
+                        while (current && !feedback) {
+                            feedback = current.querySelector('.feedback');
+                            current = current.parentElement;
+                        }
+                    }
+                }
+                
+                if (feedback) {
+                    if (correct === inputs.length) {
+                        feedback.className = 'feedback correct';
+                        feedback.textContent = '✓ מעולה! כל התשובות נכונות!';
+                    } else {
+                        feedback.className = 'feedback incorrect';
+                        feedback.textContent = `ענית נכון על ${correct} מתוך ${inputs.length} שאלות. נסה שוב!`;
+                    }
+                }
+            }
+        }
+        
+        // עדכון הפונקציות לשאלות ניתוח שונות
+        function findFeedbackForAnalysis(inputId) {
+            const input = document.getElementById(inputId);
+            if (!input) return null;
+            
+            // חפש את ה-div feedback הקרוב ביותר
+            let current = input.parentElement;
+            while (current) {
+                const feedback = current.querySelector('.feedback');
+                if (feedback) return feedback;
+                current = current.parentElement;
+            }
+            
+            // אם לא נמצא, חפש לפי ID
+            if (inputId.startsWith('n1')) return document.getElementById('feedback-n');
+            if (inputId.startsWith('n6')) return document.getElementById('feedback-n2');
+            if (inputId.startsWith('n11')) return document.getElementById('feedback-n3');
+            
+            return null;
+        }
+        
+        // הוספת בדיקות אוטומטיות לשאלות בחירה
+        document.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const name = this.name;
+                const questionId = name.replace('q', '');
+                const correctValue = document.querySelector(`input[name="${name}"][data-correct="true"]`).value;
+                checkMultipleChoice(questionId, correctValue);
+            });
+        });
+    </script>
+</body>
+</html>
+
